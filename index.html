@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRIME PAK PACKAGES | Industrial Scale. Bespoke Luxury.</title>
+    <meta name="description" content="Premium B2B packaging manufacturer engineering structural luxury boxes, hang tags, and retail branding arrays for international fashion, cosmetics, and e-commerce labels. Powered by MM Printing Agency.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        midnight: '#0A0A0A',
+                        gold: {
+                            DEFAULT: '#D4AF37',
+                            hover: '#AA8414',
+                            light: '#FAF3DC'
+                        },
+                        alabaster: '#F9F9F9',
+                        platinum: '#E5E5E5',
+                        charcoal: '#262626',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F9F9F9;
+            color: #262626;
+            -webkit-font-smoothing: antialiased;
+        }
+        .glass-navigation {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(229, 229, 229, 0.5);
+        }
+        .premium-shadow {
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.02), 0 1px 3px rgba(0, 0, 0, 0.02);
+        }
+        .premium-shadow-hover:hover {
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04), 0 1px 8px rgba(0, 0, 0, 0.02);
+            transform: translateY(-2px);
+        }
+        .grid-bg {
+            background-size: 24px 24px;
+            background-image: linear-gradient(to right, rgba(0,0,0,0.02) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(0,0,0,0.02) 1px, transparent 1px);
+        }
+        /* Custom scrollbar minimalism */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: #F9F9F9; }
+        ::-webkit-scrollbar-thumb { background: #E5E5E5; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #D4AF37; }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 glass-navigation">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-16 flex items-center justify-between">
+            
+            <a href="#" onclick="switchView('home')" class="group flex flex-col focus:outline-none">
+                <span class="font-bold text-xl tracking-tight text-midnight">PRIME PAK</span>
+                <span class="text-[9px] tracking-[0.35em] uppercase text-gold -mt-1 font-semibold">PACKAGES</span>
+            </a>
+
+            <nav class="hidden lg:flex items-center space-x-10">
+                <div class="relative group py-2">
+                    <button class="text-[13px] font-medium tracking-wide text-charcoal hover:text-midnight flex items-center space-x-1 focus:outline-none">
+                        <span>Products</span>
+                        <svg class="w-3 h-3 text-charcoal/60 group-hover:text-midnight transition-transform duration-200 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="absolute top-full left-1/2 -translate-x-1/2 w-[680px] bg-white border border-platinum p-8 rounded-xl mt-2 shadow-2xl opacity-0 translate-y-2 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-300 grid grid-cols-2 gap-8 z-50">
+                        <div>
+                            <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold mb-4">Rigid & Fine Spatial Formats</h4>
+                            <ul class="space-y-3">
+                                <li><a href="#" onclick="openProductModal('luxury-boxes')" class="text-[14px] text-charcoal hover:text-midnight font-medium block">Luxury Structural Boxes</a></li>
+                                <li><a href="#" onclick="openProductModal('paper-bags')" class="text-[14px] text-charcoal hover:text-midnight font-medium block">Architectural Paper Bags</a></li>
+                                <li><a href="#" onclick="openProductModal('poly-bags')" class="text-[14px] text-charcoal hover:text-midnight font-medium block">High-Performance Poly Bags</a></li>
+                                <li><a href="#" onclick="openProductModal('custom-packaging')" class="text-[14px] text-charcoal hover:text-midnight font-medium block">Custom Configured Solutions</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold mb-4">Tactile Brand Accents</h4>
+                            <ul class="space-y-3">
+                                <li><a href="#" onclick="openProductModal('hang-tags')" class="text-[14px] text-charcoal hover:text-midnight font-medium block">Premium Sculpted Hang Tags</a></li>
+                                <li><a href="#" onclick="openProductModal('woven-labels')" class="text-[14px] text-charcoal hover:text-midnight font-medium block">High-Density Woven Labels</a></li>
+                                <li><a href="#" onclick="openProductModal('satin-labels')" class="text-[14px] text-charcoal hover:text-midnight font-medium block">Satin Soft Care Labels</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" onclick="switchView('about')" class="nav-link text-[13px] font-medium tracking-wide text-charcoal hover:text-midnight transition-colors">About Alliance</a>
+                <a href="#" onclick="switchView('manufacturing')" class="nav-link text-[13px] font-medium tracking-wide text-charcoal hover:text-midnight transition-colors">Manufacturing Plant</a>
+                <a href="#" onclick="switchView('portfolio')" class="nav-link text-[13px] font-medium tracking-wide text-charcoal hover:text-midnight transition-colors">Case Studies</a>
+                <a href="#" onclick="switchView('quality')" class="nav-link text-[13px] font-medium tracking-wide text-charcoal hover:text-midnight transition-colors">Quality Control</a>
+                <a href="#" onclick="switchView('blog')" class="nav-link text-[13px] font-medium tracking-wide text-charcoal hover:text-midnight transition-colors">Insights</a>
+                <a href="#" onclick="switchView('contact')" class="nav-link text-[13px] font-medium tracking-wide text-charcoal hover:text-midnight transition-colors">Contact</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <a href="#" onclick="switchView('quote')" class="px-5 py-2.5 bg-midnight text-white text-[12px] font-medium tracking-wider uppercase rounded-sm hover:bg-gold hover:text-midnight transition-all duration-300 shadow-sm hover:scale-[1.02]">
+                    Request Quote
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div id="view-container" class="pt-20">
+
+        <div id="view-home" class="page-view">
+            
+            <section class="relative min-h-[calc(100vh-80px)] flex items-center bg-gradient-to-b from-white to-alabaster grid-bg border-b border-platinum/50 py-16">
+                <div class="max-w-[1440px] mx-auto px-6 lg:px-16 grid grid-cols-1 lg:grid-cols-12 gap-12 w-full items-center">
+                    <div class="lg:col-span-7 space-y-8">
+                        <div class="inline-flex items-center space-x-2 border border-platinum bg-white/80 px-3 py-1 rounded-full backdrop-blur-sm">
+                            <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-midnight">Global Logistics Operational Infrastructure</span>
+                        </div>
+                        <h1 class="text-[42px] md:text-[64px] font-bold leading-[1.1] tracking-tight text-midnight">
+                            Bespoke Packaging.<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-midnight via-charcoal to-gold">Industrial Execution Scale.</span>
+                        </h1>
+                        <p class="text-[16px] md:text-[18px] text-charcoal max-w-xl leading-relaxed font-light">
+                            Prime Pak Packages conceptualizes and engineers architectural packaging structures for international fashion houses, luxury cosmetics, and rapid-growth enterprise e-commerce platforms. Hand-in-hand with our foundational manufacturing partner, <span class="font-semibold text-midnight border-b border-gold/40">MM Printing Agency</span>.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                            <a href="#" onclick="switchView('quote')" class="px-8 py-4 bg-midnight text-white text-[13px] font-medium uppercase tracking-wider rounded-sm hover:bg-gold hover:text-midnight text-center transition-all duration-300 shadow-md">
+                                Launch RFQ Engine
+                            </a>
+                            <a href="#product-matrix" class="px-8 py-4 border border-platinum bg-white text-midnight text-[13px] font-medium uppercase tracking-wider rounded-sm hover:border-midnight text-center transition-all duration-300">
+                                View Form Factors
+                            </a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 relative flex items-center justify-center">
+                        <div class="w-full aspect-[4/5] max-h-[550px] bg-white border border-platinum/70 rounded-2xl shadow-xl overflow-hidden relative p-8 flex flex-col justify-between">
+                            <div class="absolute inset-0 bg-gradient-to-br from-alabaster via-transparent to-white opacity-40"></div>
+                            <div class="flex justify-between items-start z-10">
+                                <div>
+                                    <p class="text-[9px] font-mono tracking-widest text-gold font-bold">SPEC: PP-BOX-092</p>
+                                    <h3 class="text-lg font-bold text-midnight mt-1">Rigid Magnetic Canvas</h3>
+                                </div>
+                                <span class="text-[9px] border border-platinum px-2 py-0.5 rounded font-mono text-charcoal/70 bg-alabaster">FSC PURE</span>
+                            </div>
+                            <div class="w-full py-12 flex items-center justify-center z-10">
+                                <svg class="w-48 h-48 text-midnight/10 stroke-current" viewBox="0 0 100 100" fill="none" stroke-width="0.75" stroke-dasharray="2 2">
+                                    <polygon points="20,40 50,20 80,40 50,60" />
+                                    <polygon points="20,40 20,70 50,90 50,60" />
+                                    <polygon points="80,40 80,70 50,90 50,60" />
+                                    <line x1="20" y1="40" x2="50" y2="60" stroke-width="1" stroke-dasharray="0" class="text-gold" />
+                                    <line x1="50" y1="60" x2="80" y2="40" stroke-width="1" stroke-dasharray="0" class="text-gold" />
+                                    <line x1="50" y1="60" x2="50" y2="90" stroke-width="1" stroke-dasharray="0" class="text-gold" />
+                                </svg>
+                            </div>
+                            <div class="border-t border-platinum/60 pt-4 z-10 flex justify-between items-center text-[11px] text-charcoal/60">
+                                <span>Soft-Touch Matte Finish</span>
+                                <span class="font-medium text-midnight">Debossed Foil Accent</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-midnight text-white border-y border-neutral-800">
+                <div class="max-w-[1440px] mx-auto px-6 lg:px-16 grid grid-cols-2 lg:grid-cols-4 divide-x divide-y lg:divide-y-0 divide-neutral-800 text-center lg:text-left">
+                    <div class="p-8 lg:p-12 space-y-2">
+                        <p class="text-3xl lg:text-5xl font-light text-gold tracking-tight">30M+</p>
+                        <p class="text-[11px] uppercase tracking-widest text-platinum/50 font-medium">Annual Unit Output</p>
+                    </div>
+                    <div class="p-8 lg:p-12 space-y-2">
+                        <p class="text-3xl lg:text-5xl font-light text-gold tracking-tight">0.02%</p>
+                        <p class="text-[11px] uppercase tracking-widest text-platinum/50 font-medium">Audited Defect Cap</p>
+                    </div>
+                    <div class="p-8 lg:p-12 space-y-2">
+                        <p class="text-3xl lg:text-5xl font-light text-gold tracking-tight">100%</p>
+                        <p class="text-[11px] uppercase tracking-widest text-platinum/50 font-medium">Traceable FSC Fibers</p>
+                    </div>
+                    <div class="p-8 lg:p-12 space-y-2">
+                        <p class="text-3xl lg:text-5xl font-light text-gold tracking-tight">&lt;12h</p>
+                        <p class="text-[11px] uppercase tracking-widest text-platinum/50 font-medium">Procurement SLA</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-24 bg-white border-b border-platinum/50">
+                <div class="max-w-[1440px] mx-auto px-6 lg:px-16 grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                    <div class="lg:col-span-5 space-y-6">
+                        <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold">Structural Trust Framework</h4>
+                        <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-midnight">Institutional Reliability. Boutique Execution.</h2>
+                        <p class="text-charcoal/80 leading-relaxed text-[15px] font-light">
+                            Prime Pak Packages operates with a modern structural design office and a digital client portal layout. To power our heavy production, we have seamlessly woven our supply framework into the industrial complex of our long-term partner, <span class="text-midnight font-medium">MM Printing Agency</span>.
+                        </p>
+                        <p class="text-charcoal/80 leading-relaxed text-[15px] font-light">
+                            This operational framework eliminates enterprise risk. Your custom orders are curated by world-class structural brand designers, then fulfilled utilizing millions of dollars in established heavy machinery infrastructure.
+                        </p>
+                        <div class="pt-2">
+                            <button onclick="switchView('about')" class="inline-flex items-center space-x-2 text-[12px] font-bold uppercase tracking-widest text-midnight hover:text-gold transition-colors">
+                                <span>Inspect Alliance Architecture</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="p-8 bg-alabaster border border-platinum/60 rounded-xl space-y-4">
+                            <div class="w-10 h-10 rounded-lg bg-midnight flex items-center justify-center text-gold font-mono text-sm">M1</div>
+                            <h3 class="text-lg font-bold text-midnight">The Machine Asset Fleet</h3>
+                            <p class="text-sm text-charcoal/70 leading-relaxed font-light">Fulfillment running multi-color Heidelberg speedmasters, Bobst cutters, and high-speed multi-axis flexo lines.</p>
+                        </div>
+                        <div class="p-8 bg-alabaster border border-platinum/60 rounded-xl space-y-4">
+                            <div class="w-10 h-10 rounded-lg bg-midnight flex items-center justify-center text-gold font-mono text-sm">Q2</div>
+                            <h3 class="text-lg font-bold text-midnight">Audited Facility Controls</h3>
+                            <p class="text-sm text-charcoal/70 leading-relaxed font-light">Operating strictly to ISO 9001 and environmental metrics, completely traceable from pulp source to custom crate deliveries.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="product-matrix" class="py-24 bg-alabaster border-b border-platinum/50">
+                <div class="max-w-[1440px] mx-auto px-6 lg:px-16 space-y-16">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                        <div class="space-y-4">
+                            <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold">The Structural Directory</h4>
+                            <h2 class="text-3xl md:text-4xl font-bold tracking-tight text-midnight">Custom Physical Archetypes</h2>
+                        </div>
+                        <p class="text-charcoal/60 text-sm max-w-sm font-light">Click on any core architecture profile component to render full industrial blueprints, material options, and baseline minimum metrics.</p>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                        
+                        <div onclick="openProductModal('luxury-boxes')" class="md:col-span-7 bg-white border border-platinum/70 rounded-2xl p-8 flex flex-col justify-between h-[400px] cursor-pointer premium-shadow premium-shadow-hover transition-all duration-300">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <p class="text-[11px] font-bold uppercase tracking-widest text-gold">Archetype 01</p>
+                                    <h3 class="text-2xl font-bold text-midnight mt-1">Luxury Structural Boxes</h3>
+                                </div>
+                                <span class="text-xs font-mono text-charcoal/40">MOQ: 1,000 units</span>
+                            </div>
+                            <div class="py-4 flex justify-center text-midnight/5">
+                                <svg class="w-32 h-32 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="1"><path d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-14L4 7m8 4v10M4 7v10l8 4"/></svg>
+                            </div>
+                            <div class="flex justify-between items-center text-xs border-t border-platinum/50 pt-4 text-charcoal/60">
+                                <span>Rigid Grayboard, Linens, Foil Embossing</span>
+                                <span class="font-bold text-midnight group-hover:text-gold">Explore Engineering Grid →</span>
+                            </div>
+                        </div>
+
+                        <div onclick="openProductModal('hang-tags')" class="md:col-span-5 bg-white border border-platinum/70 rounded-2xl p-8 flex flex-col justify-between h-[400px] cursor-pointer premium-shadow premium-shadow-hover transition-all duration-300">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <p class="text-[11px] font-bold uppercase tracking-widest text-gold">Archetype 02</p>
+                                    <h3 class="text-2xl font-bold text-midnight mt-1">Premium Hang Tags</h3>
+                                </div>
+                                <span class="text-xs font-mono text-charcoal/40">MOQ: 3,000 units</span>
+                            </div>
+                            <div class="py-4 flex justify-center text-midnight/5">
+                                <svg class="w-32 h-32 stroke-current" fill="none" viewBox="0 0 24 24" stroke-width="1"><path d="M7 7h10v10H7z M9 9h6v6H9z"/></svg>
+                            </div>
+                            <div class="flex justify-between items-center text-xs border-t border-platinum/50 pt-4 text-charcoal/60">
+                                <span>High-Gsm Paperboard, Eyelets, Wax Cords</span>
+                                <span class="font-bold text-midnight">Explore Engineering Grid →</span>
+                            </div>
+                        </div>
+
+                        <div onclick="openProductModal('woven-labels')" class="md:col-span-4 bg-white border border-platinum/70 rounded-2xl p-8 flex flex-col justify-between h-[380px] cursor-pointer premium-shadow premium-shadow-hover transition-all duration-300">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <p class="text-[11px] font-bold uppercase tracking-widest text-gold">Archetype 03</p>
+                                    <h3 class="text-xl font-bold text-midnight mt-1">High-Density Woven Labels</h3>
+                                </div>
+                                <span class="text-xs font-mono text-charcoal/40">MOQ: 5,000 units</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs border-t border-platinum/50 pt-4 text-charcoal/60">
+                                <span>Damask, Taffeta, Ultrasonic Edges</span>
+                                <span class="font-bold text-midnight">Specs →</span>
+                            </div>
+                        </div>
+
+                        <div onclick="openProductModal('paper-bags')" class="md:col-span-4 bg-white border border-platinum/70 rounded-2xl p-8 flex flex-col justify-between h-[380px] cursor-pointer premium-shadow premium-shadow-hover transition-all duration-300">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <p class="text-[11px] font-bold uppercase tracking-widest text-gold">Archetype 04</p>
+                                    <h3 class="text-xl font-bold text-midnight mt-1">Architectural Paper Bags</h3>
+                                </div>
+                                <span class="text-xs font-mono text-charcoal/40">MOQ: 2,000 units</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs border-t border-platinum/50 pt-4 text-charcoal/60">
+                                <span>Reinforced Base, Grosgrain Handles</span>
+                                <span class="font-bold text-midnight">Specs →</span>
+                            </div>
+                        </div>
+
+                        <div onclick="openProductModal('custom-packaging')" class="md:col-span-4 bg-white border border-platinum/70 rounded-2xl p-8 flex flex-col justify-between h-[380px] cursor-pointer premium-shadow premium-shadow-hover transition-all duration-300">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <p class="text-[11px] font-bold uppercase tracking-widest text-gold">Archetype 05</p>
+                                    <h3 class="text-xl font-bold text-midnight mt-1">Custom Packaging Arrays</h3>
+                                </div>
+                                <span class="text-xs font-mono text-charcoal/40">Bespoke Setup</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs border-t border-platinum/50 pt-4 text-charcoal/60">
+                                <span>Tailored Sizing & Material Hybrids</span>
+                                <span class="font-bold text-midnight">Specs →</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-20 bg-white border-b border-platinum/50">
+                <div class="max-w-[1440px] mx-auto px-6 lg:px-16 space-y-10">
+                    <h4 class="text-center text-[10px] font-bold uppercase tracking-widest text-charcoal/50">Engineered Frameworks Built Explicitly For Industry Verticals</h4>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                        <div class="p-6 border border-platinum/40 rounded-xl bg-alabaster">
+                            <p class="font-bold text-midnight text-base">Luxury Haute Couture</p>
+                            <p class="text-xs text-charcoal/60 mt-1">Rigid matrices & velvet inserts</p>
+                        </div>
+                        <div class="p-6 border border-platinum/40 rounded-xl bg-alabaster">
+                            <p class="font-bold text-midnight text-base">Premium Apparel Brands</p>
+                            <p class="text-xs text-charcoal/60 mt-1">High volume tags & label suites</p>
+                        </div>
+                        <div class="p-6 border border-platinum/40 rounded-xl bg-alabaster">
+                            <p class="font-bold text-midnight text-base">Cosmetics & Beauty Houses</p>
+                            <p class="text-xs text-charcoal/60 mt-1">UV finishes & tight tolerances</p>
+                        </div>
+                        <div class="p-6 border border-platinum/40 rounded-xl bg-alabaster">
+                            <p class="font-bold text-midnight text-base">High-Growth E-Commerce</p>
+                            <p class="text-xs text-charcoal/60 mt-1">Optimized dimensional weight boxes</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-24 bg-alabaster border-b border-platinum/50">
+                <div class="max-w-[1440px] mx-auto px-6 lg:px-16 grid grid-cols-1 lg:grid-cols-12 gap-16">
+                    <div class="lg:col-span-4 space-y-4">
+                        <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold">Enterprise Validation</h4>
+                        <h2 class="text-3xl font-bold tracking-tight text-midnight">Procurement Proof Structures</h2>
+                        <p class="text-charcoal/70 text-sm leading-relaxed font-light">See how global lifestyle corporations minimize lead time anomalies and material variances through our production architecture alliance.</p>
+                    </div>
+                    <div class="lg:col-span-8 space-y-6">
+                        <div class="bg-white border border-platinum/70 p-8 rounded-xl space-y-4 shadow-sm">
+                            <p class="text-charcoal/80 text-[15px] italic font-light leading-relaxed">"As an international private label apparel provider, we struggled constantly with print color shift variances on our global hang tags. Prime Pak's technical integration with MM Printing Agency brought spectacular spectrophotometer consistency across 1.2 million run components."</p>
+                            <div class="flex items-center space-x-3 pt-2">
+                                <div class="w-8 h-8 rounded-full bg-gold/20 flex items-center justify-center font-bold text-xs text-midnight font-mono">VP</div>
+                                <div>
+                                    <p class="text-xs font-bold text-midnight">Director of Supply Operations</p>
+                                    <p class="text-[10px] text-charcoal/50 uppercase tracking-wider">Continental Apparel Corp.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-24 bg-midnight text-white text-center relative overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-tr from-neutral-900 to-midnight opacity-50"></div>
+                <div class="max-w-2xl mx-auto px-6 relative z-10 space-y-8">
+                    <h2 class="text-3xl md:text-5xl font-light font-display tracking-tight">Ready to Audit Your Brand's Physical Touchpoints?</h2>
+                    <p class="text-platinum/70 font-light text-sm md:text-base leading-relaxed">Initiate a highly granular structural brief. Receive structural material layout concepts and an exact engineering cost breakdown within 24 operational hours.</p>
+                    <div class="flex justify-center gap-4">
+                        <button onclick="switchView('quote')" class="px-8 py-4 bg-gold text-midnight font-medium uppercase tracking-widest text-[12px] rounded-sm hover:bg-white hover:text-midnight transition-all duration-300 shadow-lg">
+                            Configure RFQ Blueprint
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+
+        <div id="view-about" class="page-view hidden py-16 max-w-[1440px] mx-auto px-6 lg:px-16 space-y-16">
+            <div class="border-b border-platinum/60 pb-8 space-y-4">
+                <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold">The Operational Partnership Architecture</h4>
+                <h1 class="text-4xl font-bold tracking-tight text-midnight">Design Intent Meets Heavy Manufacturing Might</h1>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div class="space-y-6 text-charcoal/80 leading-relaxed font-light">
+                    <h3 class="text-xl font-bold text-midnight">The Vision Matrix</h3>
+                    <p>Prime Pak Packages was established specifically to overcome a glaring B2B disconnect: creative structural modernism rarely matches massive factory scale. Brands are often left to choose between nimble design studios that lack machinery, or large old-school factories that lack technical agility.</p>
+                    <p>By executing an operational alliance blueprint with <span class="text-midnight font-semibold">MM Printing Agency</span>, Prime Pak provides the best of both worlds. We bring digital portal ease, structural material innovations, and enterprise account speeds, directly married to one of the region's most reputable mechanical print floors.</p>
+                </div>
+                <div class="space-y-6 text-charcoal/80 leading-relaxed font-light bg-white border border-platinum/70 p-8 rounded-xl">
+                    <h3 class="text-xl font-bold text-midnight">Core Value Tenets</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <span class="text-gold font-bold mt-0.5">▪</span>
+                            <div>
+                                <span class="font-bold text-midnight block">Absolute Dimensional Consistency</span>
+                                <span class="text-xs text-charcoal/60">Machinery tolerances held to fractions of a millimeter across massive production batches.</span>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <span class="text-gold font-bold mt-0.5">▪</span>
+                            <div>
+                                <span class="font-bold text-midnight block">Ethical Supply Chain Traceability</span>
+                                <span class="text-xs text-charcoal/60">FSC certified, recycled fiber matrices, and sustainable ink configurations standard.</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="view-manufacturing" class="page-view hidden py-16 max-w-[1440px] mx-auto px-6 lg:px-16 space-y-16">
+            <div class="border-b border-platinum/60 pb-8 space-y-4">
+                <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold">Plant Blueprint & Assets</h4>
+                <h1 class="text-4xl font-bold tracking-tight text-midnight">The Factory Complex Machinery Architecture</h1>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 bg-white border border-platinum/70 rounded-xl space-y-4">
+                    <h3 class="font-bold text-midnight text-lg">01. Pre-Press & Color Matching</h3>
+                    <p class="text-sm text-charcoal/70 font-light">X-Rite closed-loop spectrophotometers and computer-to-plate (CTP) processors ensure digital designs map natively into ink densities without human calibration shift errors.</p>
+                </div>
+                <div class="p-6 bg-white border border-platinum/70 rounded-xl space-y-4">
+                    <h3 class="font-bold text-midnight text-lg">02. Press Floor Deployment</h3>
+                    <p class="text-sm text-charcoal/70 font-light">High-speed automated Heidelberg offset configurations paired with variable web-fed flexography assets from MM Printing Agency allow quick turnarounds on multi-million label matrices.</p>
+                </div>
+                <div class="p-6 bg-white border border-platinum/70 rounded-xl space-y-4">
+                    <h3 class="font-bold text-midnight text-lg">03. Die-Cutting & Structural Assembly</h3>
+                    <p class="text-sm text-charcoal/70 font-light">Bobst high-speed precise platen die cutters and fully automated rigid box gluer assemblies manipulate flat paperboard sheets into exact luxury dimensional structures.</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="view-portfolio" class="page-view hidden py-16 max-w-[1440px] mx-auto px-6 lg:px-16 space-y-16">
+            <div class="border-b border-platinum/60 pb-8 space-y-4">
+                <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold">Executed Brand Deployments</h4>
+                <h1 class="text-4xl font-bold tracking-tight text-midnight">Bespoke Case Studies</h1>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-white border border-platinum/70 rounded-xl p-8 space-y-4">
+                    <span class="text-[10px] font-mono bg-gold/10 text-gold font-bold px-2 py-1 rounded">HAUTE COUTURE SPEC</span>
+                    <h3 class="text-xl font-bold text-midnight">Optimizing International E-Commerce Outer Pack Structure</h3>
+                    <p class="text-sm text-charcoal/70 font-light leading-relaxed">
+                        <strong>Challenge:</strong> An international retail giant faced 4.2% structural wall crush failures during trans-Pacific air transit routes.<br>
+                        <strong>Solution:</strong> Prime Pak deployed a custom fluted corrugation grid using an integrated structural lock frame.<br>
+                        <strong>Result:</strong> Wall failures dropped to 0.01% with a 14% lighter box build weight profile.
+                    </p>
+                </div>
+                <div class="bg-white border border-platinum/70 rounded-xl p-8 space-y-4">
+                    <span class="text-[10px] font-mono bg-gold/10 text-gold font-bold px-2 py-1 rounded">COSMETICS LINE SUITE</span>
+                    <h3 class="text-xl font-bold text-midnight">Tactile Premiumization for a Luxury Cosmetics Startup Launch</h3>
+                    <p class="text-sm text-charcoal/70 font-light leading-relaxed">
+                        <strong>Challenge:</strong> Brand required unique touchpoint premiumization across a high-volume launch without exceeding strict budget targets.<br>
+                        <strong>Solution:</strong> Applied textured soft-touch film coupled with multi-level precise geometric gold debossing accents.<br>
+                        <strong>Result:</strong> Scaled high-speed printing metrics allowed safe cost caps while hitting elite shelf parameters.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="view-quality" class="page-view hidden py-16 max-w-[1440px] mx-auto px-6 lg:px-16 space-y-16">
+            <div class="border-b border-platinum/60 pb-8 space-y-4">
+                <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold">The Zero-Defect Manifesto</h4>
+                <h1 class="text-4xl font-bold tracking-tight text-midnight">Quality Control Protocols</h1>
+            </div>
+            <div class="space-y-6 text-charcoal/80 font-light max-w-3xl leading-relaxed">
+                <p>Every single packaging production batch run through the Prime Pak and MM Printing Agency network undergoes a strict four-tiered inspection routine before leaving the factory warehouse yard:</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
+                    <div class="p-6 border border-platinum bg-white rounded-lg">
+                        <h4 class="font-bold text-midnight mb-2">1. Paperboard Burst Testing</h4>
+                        <p class="text-xs text-charcoal/60">Hydraulic pressure tests verify the exact burst threshold of corrugation runs before assembly line processing begins.</p>
+                    </div>
+                    <div class="p-6 border border-platinum bg-white rounded-lg">
+                        <h4 class="font-bold text-midnight mb-2">2. Color Spectrometry Checks</h4>
+                        <p class="text-xs text-charcoal/60">Digital scanning checks run elements against base master targets to completely lock down variations in brand logo hues.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="view-blog" class="page-view hidden py-16 max-w-[1440px] mx-auto px-6 lg:px-16 space-y-16">
+            <div class="border-b border-platinum/60 pb-8 space-y-4">
+                <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold">Industrial Packaging Publications</h4>
+                <h1 class="text-4xl font-bold tracking-tight text-midnight">The Blueprint Insights</h1>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <article class="space-y-3">
+                    <div class="h-48 bg-neutral-200 rounded-lg flex items-center justify-center font-mono text-xs text-charcoal/30">[Layout Geometry Image Preset]</div>
+                    <p class="text-[11px] font-mono text-gold font-bold">GUIDES // MARCH 2026</p>
+                    <h3 class="text-lg font-bold text-midnight hover:text-gold cursor-pointer">The Procurement Guide to Unboxing Mechanics</h3>
+                    <p class="text-xs text-charcoal/60 font-light">How managing precise friction tolerances inside rigid telescoping setup boxes enhances user perception of brand luxury value metrics.</p>
+                </article>
+                <article class="space-y-3">
+                    <div class="h-48 bg-neutral-200 rounded-lg flex items-center justify-center font-mono text-xs text-charcoal/30">[Material Analytics Image Preset]</div>
+                    <p class="text-[11px] font-mono text-gold font-bold">SUSTAINABILITY // FEB 2026</p>
+                    <h3 class="text-lg font-bold text-midnight hover:text-gold cursor-pointer">Understanding Post-Consumer Fiber Matrices</h3>
+                    <p class="text-xs text-charcoal/60 font-light">An engineering look at maintaining structural integrity across retail kraft layouts while utilizing high percentages of recycled materials.</p>
+                </article>
+            </div>
+        </div>
+
+
+        <div id="view-contact" class="page-view hidden py-16 max-w-[1440px] mx-auto px-6 lg:px-16 space-y-16">
+            <div class="border-b border-platinum/60 pb-8 space-y-4">
+                <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold">Direct Communications Network</h4>
+                <h1 class="text-4xl font-bold tracking-tight text-midnight">Connect with Procurement</h1>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                <div class="lg:col-span-5 space-y-6 font-light text-sm">
+                    <p class="text-charcoal/80 leading-relaxed">Our unified corporate sales office manages all inbound global procurement requests, synchronizing workflows directly into our design facility and the manufacturing plant floor layout.</p>
+                    <div class="space-y-3 border-t border-platinum/60 pt-6">
+                        <p class="font-bold text-midnight text-base">The Command Hub Contacts</p>
+                        <p><strong>Primary Line:</strong> +1 (800) 555-PRIME</p>
+                        <p><strong>Enterprise Mailbox:</strong> procurement@primepakpackages.com</p>
+                        <p><strong>Operations Complex:</strong> In partnership with MM Printing Agency Facility Yards</p>
+                    </div>
+                </div>
+                <div class="lg:col-span-7 bg-white p-8 border border-platinum/70 rounded-xl shadow-sm">
+                    <form onsubmit="event.preventDefault(); alert('Message arrays recorded successfully. Tactical alignment representative routed.');" class="space-y-4">
+                        <div>
+                            <label class="block text-[11px] uppercase tracking-widest font-bold text-charcoal/60 mb-2">Corporate Entity Name</label>
+                            <input type="text" required placeholder="e.g. Luxury Retail Holdings" class="w-full px-4 py-3 border border-platinum rounded-md text-sm focus:outline-none focus:border-midnight bg-alabaster">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] uppercase tracking-widest font-bold text-charcoal/60 mb-2">Procurement Officer Contact Email</label>
+                            <input type="email" required placeholder="e.g. officer@brand.com" class="w-full px-4 py-3 border border-platinum rounded-md text-sm focus:outline-none focus:border-midnight bg-alabaster">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] uppercase tracking-widest font-bold text-charcoal/60 mb-2">Message Matrix Brief</label>
+                            <textarea rows="4" placeholder="Detail parameters..." class="w-full px-4 py-3 border border-platinum rounded-md text-sm focus:outline-none focus:border-midnight bg-alabaster"></textarea>
+                        </div>
+                        <button type="submit" class="w-full py-4 bg-midnight text-white uppercase text-[12px] font-bold tracking-widest hover:bg-gold hover:text-midnight transition-colors duration-300">Transmit Secure Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="view-quote" class="page-view hidden py-16 max-w-[1440px] mx-auto px-6 lg:px-16 space-y-12">
+            <div class="text-center space-y-3 max-w-xl mx-auto">
+                <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold">The B2B Procurement Pipeline</h4>
+                <h1 class="text-3xl font-bold tracking-tight text-midnight">Interactive Scoping Matrix</h1>
+                <p class="text-xs text-charcoal/60 font-light">Configure operational specifications step-by-step to feed directly into our pricing evaluation systems.</p>
+            </div>
+
+            <div class="max-w-2xl mx-auto bg-white border border-platinum/80 rounded-2xl p-8 lg:p-12 shadow-2xl relative">
+                
+                <div class="flex justify-between items-center border-b border-platinum/50 pb-6 mb-10">
+                    <div id="step-dot-1" class="flex items-center space-x-2 text-midnight font-bold">
+                        <span class="w-6 h-6 rounded-full bg-midnight text-white text-xs flex items-center justify-center font-mono">1</span>
+                        <span class="text-[11px] uppercase tracking-wider">Format</span>
+                    </div>
+                    <div id="step-dot-2" class="flex items-center space-x-2 text-charcoal/40">
+                        <span class="w-6 h-6 rounded-full border border-platinum text-xs flex items-center justify-center font-mono">2</span>
+                        <span class="text-[11px] uppercase tracking-wider">Volume</span>
+                    </div>
+                    <div id="step-dot-3" class="flex items-center space-x-2 text-charcoal/40">
+                        <span class="w-6 h-6 rounded-full border border-platinum text-xs flex items-center justify-center font-mono">3</span>
+                        <span class="text-[11px] uppercase tracking-wider">Verification</span>
+                    </div>
+                </div>
+
+                <div class="min-h-[240px]">
+                    
+                    <div id="rfq-stage-1" class="rfq-stage space-y-6">
+                        <h3 class="text-lg font-bold text-midnight">Select Targeted Structural Architecture Profile</h3>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div onclick="selectRfqOption('category', 'Luxury Boxes', this)" class="p-4 border border-platinum rounded-xl bg-alabaster hover:border-gold cursor-pointer transition-colors flex justify-between items-center">
+                                <span class="text-sm font-medium text-midnight">Luxury Boxes</span>
+                                <span class="w-2 h-2 rounded-full bg-transparent border border-platinum"></span>
+                            </div>
+                            <div onclick="selectRfqOption('category', 'Hang Tags', this)" class="p-4 border border-platinum rounded-xl bg-alabaster hover:border-gold cursor-pointer transition-colors flex justify-between items-center">
+                                <span class="text-sm font-medium text-midnight">Premium Hang Tags</span>
+                                <span class="w-2 h-2 rounded-full bg-transparent border border-platinum"></span>
+                            </div>
+                            <div onclick="selectRfqOption('category', 'Woven Labels', this)" class="p-4 border border-platinum rounded-xl bg-alabaster hover:border-gold cursor-pointer transition-colors flex justify-between items-center">
+                                <span class="text-sm font-medium text-midnight">Woven Labels</span>
+                                <span class="w-2 h-2 rounded-full bg-transparent border border-platinum"></span>
+                            </div>
+                            <div onclick="selectRfqOption('category', 'Paper Bags', this)" class="p-4 border border-platinum rounded-xl bg-alabaster hover:border-gold cursor-pointer transition-colors flex justify-between items-center">
+                                <span class="text-sm font-medium text-midnight">Paper Bags</span>
+                                <span class="w-2 h-2 rounded-full bg-transparent border border-platinum"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="rfq-stage-2" class="rfq-stage hidden space-y-6">
+                        <h3 class="text-lg font-bold text-midnight">Determine Logistical Logistics Run Scale</h3>
+                        <div class="space-y-3">
+                            <div onclick="selectRfqOption('volume', 'Standard Setup Tier', this)" class="p-4 border border-platinum rounded-xl bg-alabaster hover:border-charcoal cursor-pointer transition-colors flex justify-between items-center">
+                                <div>
+                                    <p class="text-sm font-bold text-midnight">Standard Infrastructure Run</p>
+                                    <p class="text-xs text-charcoal/50">Baseline run scope limits (e.g. 1,000 - 5,000 units)</p>
+                                </div>
+                                <span class="w-2 h-2 rounded-full bg-transparent border border-platinum"></span>
+                            </div>
+                            <div onclick="selectRfqOption('volume', 'Enterprise Multi-Tier Run', this)" class="p-4 border border-platinum rounded-xl bg-alabaster hover:border-charcoal cursor-pointer transition-colors flex justify-between items-center">
+                                <div>
+                                    <p class="text-sm font-bold text-midnight">Enterprise Volume Scaling Run</p>
+                                    <p class="text-xs text-charcoal/50">Highly continuous factory runs (5,000 - 50,000+ units)</p>
+                                </div>
+                                <span class="w-2 h-2 rounded-full bg-transparent border border-platinum"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="rfq-stage-3" class="rfq-stage hidden space-y-4">
+                        <h3 class="text-lg font-bold text-midnight">Enterprise Contact & Tech Pack Credentials</h3>
+                        <div class="space-y-3">
+                            <div>
+                                <label class="block text-[10px] uppercase tracking-widest font-bold text-charcoal/60 mb-1">Procurement Officer Direct Name</label>
+                                <input id="rfq-name" type="text" placeholder="e.g. Sarah Jenkins" class="w-full px-4 py-3 border border-platinum rounded bg-alabaster text-sm focus:outline-none focus:border-midnight">
+                            </div>
+                            <div>
+                                <label class="block text-[10px] uppercase tracking-widest font-bold text-charcoal/60 mb-1">Corporate Domain Email</label>
+                                <input id="rfq-email" type="email" placeholder="e.g. s.jenkins@brandhouse.com" class="w-full px-4 py-3 border border-platinum rounded bg-alabaster text-sm focus:outline-none focus:border-midnight">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex justify-between items-center mt-10 pt-6 border-t border-platinum/50">
+                    <button id="rfq-prev-btn" onclick="adjustRfqStage(-1)" class="text-xs uppercase tracking-widest font-bold text-charcoal/40 pointer-events-none opacity-0 transition-all duration-200 hover:text-midnight">
+                        ← Previous State
+                    </button>
+                    <button id="rfq-next-btn" onclick="adjustRfqStage(1)" class="px-6 py-3 bg-midnight text-white text-xs uppercase tracking-widest font-bold rounded-sm hover:bg-gold hover:text-midnight transition-all duration-300">
+                        Advance Matrix →
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <section class="py-24 bg-white border-t border-platinum/50">
+        <div class="max-w-[800px] mx-auto px-6 space-y-8">
+            <div class="text-center space-y-2">
+                <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold">Operational Clarifications</h4>
+                <h2 class="text-2xl font-bold tracking-tight text-midnight">Frequently Examined Core Operations</h2>
+            </div>
+            <div class="divide-y divide-platinum/80 border-y border-platinum/80">
+                <div class="py-4">
+                    <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center font-bold text-sm text-midnight text-left focus:outline-none py-2">
+                        <span>How does the production partnership with MM Printing Agency optimize client order pipelines?</span>
+                        <span class="text-gold text-lg font-mono font-light">+</span>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-xs text-charcoal/70 leading-relaxed font-light">
+                        <p class="pt-2 pb-4">Prime Pak serves as the elite specialized structural design interface and digital configuration layout portal. All structural volume manufacturing processes run inside the heavy machine line fleet owned and audited by MM Printing Agency, eliminating corporate reliability risk completely from day one.</p>
+                    </div>
+                </div>
+                <div class="py-4">
+                    <button onclick="toggleAccordion(this)" class="w-full flex justify-between items-center font-bold text-sm text-midnight text-left focus:outline-none py-2">
+                        <span>What are the absolute baseline configuration Minimum Order Quantities (MOQs)?</span>
+                        <span class="text-gold text-lg font-mono font-light">+</span>
+                    </button>
+                    <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out text-xs text-charcoal/70 leading-relaxed font-light">
+                        <p class="pt-2 pb-4">Our baseline engineering setup setups start at 1,000 units for luxury rigid structural boxes, 2,000 units for architectural handled paper bags, and 3,000 to 5,000 units for fine woven and satin garment labels.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="product-spec-modal" class="fixed inset-0 z-50 bg-midnight/40 backdrop-blur-sm flex items-center justify-center p-4 hidden" onclick="closeProductModal()">
+        <div class="bg-white border border-platinum w-full max-w-3xl rounded-2xl p-8 lg:p-12 shadow-2xl space-y-6 relative max-h-[90vh] overflow-y-auto" onclick="event.stopPropagation()">
+            <button onclick="closeProductModal()" class="absolute top-6 right-6 text-charcoal/40 hover:text-midnight font-mono text-xl focus:outline-none">×</button>
+            <div>
+                <p id="modal-badge" class="text-[10px] font-bold uppercase tracking-widest text-gold">ENGINEERING DATASHEET</p>
+                <h2 id="modal-title" class="text-2xl font-bold tracking-tight text-midnight mt-1">Product Blueprint Archetype</h2>
+            </div>
+            
+            <div class="overflow-x-auto border border-platinum rounded-lg">
+                <table class="w-full text-left text-xs border-collapse">
+                    <thead>
+                        <tr class="bg-alabaster border-b border-platinum text-[10px] uppercase tracking-widest text-charcoal/60 font-bold">
+                            <th class="p-4">Engineering Property Matrix</th>
+                            <th class="p-4">Fulfillment Spec Specification Parameters</th>
+                        </tr>
+                    </thead>
+                    <tbody id="modal-table-body" class="divide-y divide-platinum text-charcoal/80">
+                        </tbody>
+                </table>
+            </div>
+            <div class="pt-4 flex justify-end">
+                <button onclick="closeProductModal(); switchView('quote');" class="px-6 py-3 bg-midnight text-white text-xs uppercase tracking-widest font-bold rounded-sm hover:bg-gold hover:text-midnight transition-colors">Route Blueprint into RFQ Pipeline</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-midnight text-white pt-20 pb-10 border-t border-neutral-900 relative z-10">
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 pb-12 border-b border-neutral-900">
+            <div class="lg:col-span-2 space-y-4">
+                <div>
+                    <span class="font-bold text-xl tracking-tight text-white block">PRIME PAK</span>
+                    <span class="text-[9px] tracking-[0.35em] uppercase text-gold block font-semibold -mt-1">PACKAGES</span>
+                </div>
+                <p class="text-xs text-platinum/50 max-w-xs leading-relaxed font-light">Premium architectural packaging setups executed down to exact millimeter structural parameters. Fulfilling high-volume runs through the heavy industrial plant complex of MM Printing Agency.</p>
+            </div>
+            <div>
+                <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold mb-4">Structural Formats</h4>
+                <ul class="space-y-2 text-xs text-platinum/60 font-light">
+                    <li><a href="#" onclick="openProductModal('luxury-boxes')" class="hover:text-white transition-colors">Luxury Boxes</a></li>
+                    <li><a href="#" onclick="openProductModal('hang-tags')" class="hover:text-white transition-colors">Premium Hang Tags</a></li>
+                    <li><a href="#" onclick="openProductModal('woven-labels')" class="hover:text-white transition-colors">High-Density Woven Labels</a></li>
+                    <li><a href="#" onclick="openProductModal('paper-bags')" class="hover:text-white transition-colors">Architectural Paper Bags</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold mb-4">Command Channels</h4>
+                <ul class="space-y-2 text-xs text-platinum/60 font-light">
+                    <li><a href="#" onclick="switchView('about')" class="hover:text-white transition-colors">Alliance Framework</a></li>
+                    <li><a href="#" onclick="switchView('manufacturing')" class="hover:text-white transition-colors">Machinery Complex</a></li>
+                    <li><a href="#" onclick="switchView('quality')" class="hover:text-white transition-colors">Quality Assurance Gates</a></li>
+                    <li><a href="#" onclick="switchView('portfolio')" class="hover:text-white transition-colors">Bespoke Case Analytics</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-[10px] font-bold uppercase tracking-widest text-gold mb-4">Corporate Security</h4>
+                <p class="text-xs text-platinum/70">Sales Router Hub:<br><span class="font-bold text-white font-mono text-sm">+1 (800) 555-PRIME</span></p>
+                <span class="text-[10px] text-neutral-600 block mt-4 font-mono">Continuous Plant Monitoring Configured</span>
+            </div>
+        </div>
+        <div class="max-w-[1440px] mx-auto px-6 lg:px-16 pt-6 flex flex-col md:flex-row justify-between items-center text-[11px] text-neutral-600 font-mono tracking-tight">
+            <p>© 2026 PRIME PAK PACKAGES. Technical Deployment Framework. Operational Partners With MM Printing Agency Corp.</p>
+            <p class="mt-2 md:mt-0">FSC® Certified Core Execution Operations</p>
+        </div>
+    </footer>
+
+    <script>
+        // MULTI-STAGE APPARATUS NAVIGATION
+        function switchView(viewId) {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            document.querySelectorAll('.page-view').forEach(view => view.classList.add('hidden'));
+            
+            const targetView = document.getElementById(`view-${viewId}`);
+            if (targetView) {
+                targetView.classList.remove('hidden');
+            }
+            
+            // Adjust header shadow visual states
+            const header = document.querySelector('header');
+            if (viewId !== 'home') {
+                header.classList.add('shadow-md');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        }
+
+        // GRANULAR ACCORDION COMPONENT ACTIONS
+        function toggleAccordion(element) {
+            const panel = element.nextElementSibling;
+            const marker = element.querySelector('span:last-child');
+            if (panel.style.maxHeight && panel.style.maxHeight !== "0px") {
+                panel.style.maxHeight = "0px";
+                marker.textContent = "+";
+            } else {
+                panel.style.maxHeight = panel.scrollHeight + "px";
+                marker.textContent = "−";
+            }
+        }
+
+        // DATA DICTIONARIES FOR THE REPLICABLE SCHEMATIC MODALS
+        const specDatabase = {
+            'luxury-boxes': {
+                title: 'Luxury Structural Rigid Setup Boxes',
+                badge: 'ARCHETYPE SPEC MATRIX // REINFORCED RECTANGULAR CELL',
+                specs: [
+                    ['Structural Foundation Base', 'High-density greyboard matrix cores (1200gsm - 1800gsm parameters)'],
+                    ['Facing Wrap Elements', 'Italian custom textured linens, fine art papers, dyed mineral kraft extensions'],
+                    ['Fidelity Imprint Routines', 'Spectrophotometer matched spot color offset inline runs, Hexachrome array options'],
+                    ['Finishing Treatments', '3D true metallic foil micro-embossing depth calibrations, matte velvet protection layers'],
+                    ['Closure Engineering Assemblies', 'Inset rare-earth neodymium chemical magnetic attraction modules']
+                ]
+            },
+            'hang-tags': {
+                title: 'Premium Sculpted Silhouette Hang Tags',
+                badge: 'TACTILE ACCESSORY BLUEPRINT // DENSE MATRIX CARD',
+                specs: [
+                    ['Substrate Density Limits', 'Multi-ply pasted paperboards (400gsm - 900gsm ultra-rigid parameters)'],
+                    ['Edge Finish Profiles', 'Clean high-pressure vertical hydraulic die cuts, tinted multi-pass raw edges'],
+                    ['Emboss Processing Layout', 'Heavy multi-ton dimensional magnesium plate debossing structures'],
+                    ['Fastening Rigging Arrays', 'Natural raw bees-waxed linen strings, black steel safety pins, custom brass eyelets']
+                ]
+            },
+            'woven-labels': {
+                title: 'High-Density Damask Needle Woven Labels',
+                badge: 'MICRO-WEAVE BRAND ACCENT // INFRARED LASER EDGES',
+                specs: [
+                    ['Yarn Count Matrix Density', '100% fine denier polyester warp threads matching micro-text resolutions'],
+                    ['Edge Processing Formats', 'Ultrasonic smooth non-fray edge lines, complete security hot wire processing'],
+                    ['Fold Configuration Options', 'End-fold lines, center-loop fold templates, custom mechanical miter loops']
+                ]
+            },
+            'paper-bags': {
+                title: 'Architectural Handled Retail Paper Bags',
+                badge: 'STRUCTURAL CARRIER COMPONENT // REINFORCED CORNER SPINE',
+                specs: [
+                    ['Material Base Configuration', 'Premium long-fiber virgin white kraft paper matrices (180gsm - 250gsm)'],
+                    ['Base Support Assemblies', 'Glued underlying mechanical cardboard floor boards matching high weight caps'],
+                    ['Handle Structural Lines', 'Inset double-knot grosgrain ribbon arrays, pure cotton cords, custom die cuts']
+                ]
+            },
+            'poly-bags': {
+                title: 'High-Performance Poly Shipping Packaging Assemblies',
+                badge: 'RESILIENT RETENTION ARRAY // CO-EXTRUDED FILMS',
+                specs: [
+                    ['Polymer Film Properties', 'Co-extruded multi-layer low density poly (LDPE) matte finish surfaces'],
+                    ['Security Sealing Seals', 'Permanent high-bond hot melt adhesive strips tracking absolute seal security'],
+                    ['Eco Integration Options', 'D2W biodegradable masterbatch, high post-consumer recycled content setups']
+                ]
+            },
+            'custom-packaging': {
+                title: 'Custom Configured Hybrid Structural Formats',
+                badge: 'BESPOKE CONFIGURATION SUITE // CUSTOM DIE MATRICES',
+                specs: [
+                    ['Development Framework', 'Bespoke parameters mapped directly to supplied electronic CAD tech pack files'],
+                    ['Material Integration Layout', 'Hybrids fusing thermoformed pulp plates inside custom geometric card structures'],
+                    ['Tooling Development Scope', 'Custom physical sampling mockups produced within 5 business routing days']
+                ]
+            }
+        };
+
+        function openProductModal(key) {
+            const data = specDatabase[key];
+            if (!data) return;
+            document.getElementById('modal-title').textContent = data.title;
+            document.getElementById('modal-badge').textContent = data.badge;
+            
+            const tbody = document.getElementById('modal-table-body');
+            tbody.innerHTML = '';
+            data.specs.forEach(row => {
+                const tr = document.createElement('tr');
+                tr.innerHTML = `<td class="p-4 font-semibold text-midnight border-r border-platinum/60">${row[0]}</td><td class="p-4 font-light">${row[1]}</td>`;
+                tbody.appendChild(tr);
+            });
+            
+            document.getElementById('product-spec-modal').classList.remove('hidden');
+        }
+
+        function closeProductModal() {
+            document.getElementById('product-spec-modal').classList.add('hidden');
+        }
+
+        // REPLICABLE MULTI-STEP RFQ PIPELINE ENGINE MANAGEMENT
+        let currentRfqStage = 1;
+        let rfqSelections = { category: '', volume: '' };
+
+        function selectRfqOption(field, value, element) {
+            rfqSelections[field] = value;
+            // Clear parallel choice highlight markers
+            element.parentElement.querySelectorAll('div').forEach(div => {
+                div.classList.remove('border-midnight', 'bg-midnight', 'text-white');
+                div.classList.add('border-platinum', 'bg-alabaster', 'text-charcoal');
+                const dot = div.querySelector('span:last-child');
+                if (dot) dot.className = "w-2 h-2 rounded-full bg-transparent border border-platinum";
+            });
+            // Apply selected aesthetic modifications
+            element.classList.remove('border-platinum', 'bg-alabaster', 'text-charcoal');
+            element.classList.add('border-midnight', 'bg-midnight', 'text-white');
+            const targetDot = element.querySelector('span:last-child');
+            if (targetDot) targetDot.className = "w-2 h-2 rounded-full bg-gold";
+        }
+
+        function adjustRfqStage(direction) {
+            if (direction === 1 && currentRfqStage === 1 && !rfqSelections.category) {
+                alert('Please identify target structural architecture to proceed.'); return;
+            }
+            if (direction === 1 && currentRfqStage === 2 && !rfqSelections.volume) {
+                alert('Please determine operational production run criteria to proceed.'); return;
+            }
+            if (direction === 1 && currentRfqStage === 3) {
+                const name = document.getElementById('rfq-name').value;
+                const email = document.getElementById('rfq-email').value;
+                if(!name || !email) { alert('Credentials require valid contact parameter text entries.'); return; }
+                alert(`RFQ PIPELINE SECURED\nCategory: ${rfqSelections.category}\nScale Run: ${rfqSelections.volume}\nOfficer: ${name}\nDirectives routed into operational factory schedules.`);
+                switchView('home');
+                return;
+            }
+
+            currentRfqStage += direction;
+            
+            // Toggle visual framework blocks
+            document.querySelectorAll('.rfq-stage').forEach((stage, idx) => {
+                if (idx + 1 === currentRfqStage) stage.classList.remove('hidden');
+                else stage.classList.add('hidden');
+            });
+
+            // Adjust navigation action controls
+            const prevBtn = document.getElementById('rfq-prev-btn');
+            const nextBtn = document.getElementById('rfq-next-btn');
+            
+            if (currentRfqStage === 1) {
+                prevBtn.classList.add('opacity-0', 'pointer-events-none');
+            } else {
+                prevBtn.classList.remove('opacity-0', 'pointer-events-none');
+            }
+
+            if (currentRfqStage === 3) nextBtn.textContent = "Authorize RFQ Pipeline ✔";
+            else nextBtn.textContent = "Advance Matrix →";
+
+            // Update top dot indicators
+            for (let i = 1; i <= 3; i++) {
+                const dot = document.getElementById(`step-dot-${i}`);
+                if (i <= currentRfqStage) {
+                    dot.classList.remove('text-charcoal/40');
+                    dot.classList.add('text-midnight', 'font-bold');
+                    dot.querySelector('span').classList.add('bg-midnight', 'text-white');
+                } else {
+                    dot.classList.remove('text-midnight', 'font-bold');
+                    dot.classList.add('text-charcoal/40');
+                    dot.querySelector('span').classList.remove('bg-midnight', 'text-white');
+                }
+            }
+        }
+    </script>
+</body>
+</html>
